@@ -13,4 +13,6 @@ I build products with AI-assisted development, and I created **[Lifny](https://w
 
 **Tools:** JavaScript · HTML/CSS · Python · Playwright · GitHub Actions · AI coding assistants
 
+**Location:** Singapore · Manila · Jakarta
+
 **Contact:** [LinkedIn](https://www.linkedin.com/in/vincent-braga)

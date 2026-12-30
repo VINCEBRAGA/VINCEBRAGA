@@ -1,6 +1,14 @@
 # Hi, I'm Vincent Braga
 
-I build products with AI-assisted development, and I created **[Lifny](https://www.lifny.com)**, a free two-minute quiz about what you make time for.
+I'm a total rewards and people analytics executive who also builds AI-assisted products. I created **[Lifny](https://www.lifny.com)**, a free two-minute quiz about what you make time for.
+
+### Background
+
+- SVP and Strategic Rewards Adviser at Indosat, leading AI talent and adoption
+- 20+ years in total rewards, including JG Summit, Avon and Jollibee
+- Led rewards and people analytics for a 45,000-employee group
+- CCP, CBP and GRP (WorldatWork)
+- MA Political Economy, University of Asia and the Pacific
 
 ### Featured project
 
@@ -16,3 +24,5 @@ I build products with AI-assisted development, and I created **[Lifny](https://w
 **Location:** Singapore · Manila · Jakarta
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/vincent-braga)
+
+*Lifny is a personal project, not affiliated with my employer.*

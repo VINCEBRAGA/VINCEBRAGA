@@ -1,28 +1,26 @@
-# Hi, I'm Vincent Braga
+# Vincent Braga
 
-I'm a total rewards and people analytics executive who also builds AI-assisted products. I created **[Lifny](https://www.lifny.com)**, a free two-minute quiz about what you make time for.
+**HR executive · Total Rewards and People Analytics · AI product leadership**
 
-### Background
+If AI saves me an hour writing a report and you spend that hour checking it, what did we save?
 
-- SVP and Strategic Rewards Adviser at Indosat, leading AI talent and adoption
-- 20+ years in total rewards, including JG Summit, Avon and Jollibee
-- Led rewards and people analytics for a 45,000-employee group
-- CCP, CBP and GRP (WorldatWork)
-- MA Political Economy, University of Asia and the Pacific
+I’ve spent 25 years in HR, more than 20 of them in Total Rewards. I led rewards and people analytics for a group of 45,000 employees. Today I focus on how AI changes who does the work, who checks it and who gets the time back.
 
-### Featured project
+## [Lifny · The Human Equation](https://github.com/VINCEBRAGA/the-human-equation)
 
-**[Lifny · The Human Equation](https://github.com/VINCEBRAGA/the-human-equation)**
+I created [Lifny](https://www.lifny.com/) to help people decide what to do with time saved by AI. I set the product scope and approve releases. AI assistants contributed code, tests, documentation and reviews.
 
-- Live, mobile-first quiz with 28 illustrated profiles and no sign-up
-- Privacy by default: analytics stay off until a visitor allows them
-- 52 Python simulation experiments with automated rebuild checks
-- [Case study](https://github.com/VINCEBRAGA/the-human-equation/blob/main/docs/CASE-STUDY.md): the key decisions, and what happened when fixing the model erased its headline result
+**Which date would you tell an employee?** In [Which payday counts?](https://www.lifny.com/stories/orchestrator-07.html), a fictional raise is approved on Friday, takes effect on Monday and misses the payroll cutoff. Before AI drafts an announcement, someone has to check which payslip will actually change.
 
-**Tools:** JavaScript · HTML/CSS · Python · Playwright · GitHub Actions · AI coding assistants
+### Two decisions you can inspect
 
-**Location:** Singapore · Manila · Jakarta
+- **What to publish.** A Python simulation initially favored selective AI use by 0.96 points out of 100. After three corrections, the gap was −0.07. Both versions are public. [Compare the original and corrected results](https://github.com/VINCEBRAGA/the-human-equation/blob/main/science-integrated-v2/README.md).
+- **What to collect.** People can make a weekly plan without an account. Saving it on their device is optional, and analytics require consent. [See the design decisions](https://github.com/VINCEBRAGA/the-human-equation/pull/84).
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/vincent-braga)
+[Try Lifny](https://www.lifny.com/) · [Read the case study](https://github.com/VINCEBRAGA/the-human-equation/blob/main/docs/CASE-STUDY.md) · [Connect on LinkedIn](https://www.linkedin.com/in/vincent-braga)
 
-*Lifny is a personal project, not affiliated with my employer.*
+**Project tools** · Python, JavaScript, Playwright and GitHub Actions
+
+**Credentials** · CCP, CBP and GRP (WorldatWork) · MA in Political Economy, University of Asia and the Pacific
+
+*Lifny is an independent personal project.*
